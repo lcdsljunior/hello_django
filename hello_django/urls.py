@@ -22,5 +22,8 @@ from core import views
 urlpatterns = [
     path('admin/', admin.site.urls),
     path('hello/<nome>/<int:idade>/', views.hello),
-    path('complemento/<job>/<year>/', views.complemento)
+    path('complemento/<job>/<year>/', views.complemento),
+    path('soma/<int:a>/<int:b>/', views.soma),
+    path('divisao/<int:a>/<int:b>', views.divisao),
+    path('subtracao/<int:a>/<int:b>', views.subtracao),
 ]
